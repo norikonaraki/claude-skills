@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+tools/bin/*
+!tools/bin/.gitkeep
+biblioteca/
+.venv/
+*.skill
+# marcas propias: quita esta regla si quieres versionar las tuyas
+marcas/*
+!marcas/demo/
+# trabajo de cada video: no se publica
+proyectos/
